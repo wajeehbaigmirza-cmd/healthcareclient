@@ -41,11 +41,11 @@ The healthcare client needed a centralized, real-time dashboard to:
 ## 🔧 Data Pipeline Architecture
  
 ```
-📥 Sources           ⚙️ ELT            🗄️ Destination        📊 Visualization
-──────────────       ─────────         ──────────────        ────────────────
+📥 Sources             ⚙️ ELT            🗄️ Destination        📊 Visualization
+──────────────         ─────────          ──────────────        ────────────────
 Google Sheets  ──┐                                        
-                  ├──► Airbyte ────────► Clickhouse ──────►  Apache Superset
-Clickhouse     ──┘   (ELT Pipeline)   (Data Warehouse)        (Dashboard)
+                 ├────► Airbyte  ────────►  Clickhouse  ──────►  Apache Superset
+MS SQL Server  ──┘   (ELT Pipeline)      (Data Warehouse)         (Dashboard)
 ```
  
 ## 🛠️ Tools & Technologies
