@@ -75,7 +75,7 @@ MS SQL Server  ──┘   (ELT Pipeline)      (Data Warehouse)         (Dashboa
  
 ## 📸 Dashboard Preview
  
-![Healthcare Billing Dashboard](./Medical_Healthcare_Client.pdf)
+![Healthcare Billing Dashboard](./Medical%20Healthcare%20Client.pdf)
  
 > *Client name redacted for confidentiality*
  
